@@ -10,6 +10,7 @@ import { Header } from './components/Header';
 import { Hero } from './components/Hero';
 import { MenuSection } from './components/MenuSection';
 import { SelectionDrawer } from './components/SelectionDrawer';
+import { SponsoredSection } from './components/SponsoredSection';
 import { WeddingCakesSection } from './components/WeddingCakesSection';
 import { MENU_ITEMS, type MenuItem } from './data/catalog';
 
@@ -115,6 +116,7 @@ export default function App() {
           prefillNotes={prefillNotes}
           onClearPrefill={handleClearPrefill}
         />
+        <SponsoredSection />
       </main>
 
       <Footer />
