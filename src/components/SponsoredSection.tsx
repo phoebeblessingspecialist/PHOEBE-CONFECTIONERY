@@ -35,6 +35,74 @@ const BANNER_IFRAME_SRCDOC = `<!doctype html>
   </body>
 </html>`;
 
+type SponsoredBannerFrameProps = {
+  title: string;
+};
+
+function SponsoredBannerFrame({ title }: SponsoredBannerFrameProps) {
+  return (
+    <div className="overflow-hidden rounded-sm border border-[#EED0DA] bg-white p-2">
+      <iframe
+        title={title}
+        srcDoc={BANNER_IFRAME_SRCDOC}
+        width={160}
+        height={300}
+        loading="lazy"
+        sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox"
+        referrerPolicy="no-referrer"
+        className="block border-0"
+      />
+    </div>
+  );
+}
+
+type SponsoredBannerStripProps = {
+  placementLabel: string;
+  linkLabel: string;
+  background?: 'blush' | 'white';
+};
+
+export function SponsoredBannerStrip({
+  placementLabel,
+  linkLabel,
+  background = 'blush',
+}: SponsoredBannerStripProps) {
+  const bgClass = background === 'white' ? 'bg-white' : 'bg-[#FFF7F9]';
+
+  return (
+    <aside
+      aria-label={`Sponsored content — ${placementLabel}`}
+      className={`border-b border-[#EED0DA] ${bgClass} py-10`}
+    >
+      <div className="mx-auto max-w-[1240px] px-5 sm:px-8">
+        <div className="flex flex-col items-center justify-between gap-6 rounded-sm border border-[#EED0DA] bg-white/80 p-6 sm:flex-row">
+          <div className="flex flex-col items-center text-center sm:items-start sm:text-left">
+            <p className="text-xs font-medium tracking-[0.12em] text-[#876371] uppercase">
+              Sponsored
+            </p>
+            <p className="mt-1.5 max-w-md text-sm leading-[1.6] text-[#6B4A57]">
+              Support Phoebe Confectionery by exploring curated partner offers alongside our custom cake gallery.
+            </p>
+            <a
+              href={DIRECT_SPONSORED_URL}
+              target="_blank"
+              rel="noopener noreferrer sponsored nofollow"
+              className="mt-4 inline-flex min-h-[40px] items-center gap-1.5 rounded-sm border border-[#EED0DA] bg-[#FFF7F9] px-4 py-2 text-xs font-medium text-[#B83B6A] transition-colors hover:border-[#C23B6B] hover:text-[#A32D58]"
+            >
+              <span>{linkLabel}</span>
+              <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+            </a>
+          </div>
+
+          <div className="shrink-0">
+            <SponsoredBannerFrame title={`Sponsored banner advertisement — ${placementLabel}`} />
+          </div>
+        </div>
+      </div>
+    </aside>
+  );
+}
+
 export function SponsoredSection() {
   const nativeHostRef = useRef<HTMLDivElement | null>(null);
 
@@ -82,18 +150,7 @@ export function SponsoredSection() {
           </div>
 
           <div className="flex justify-center lg:col-span-3 lg:justify-end">
-            <div className="overflow-hidden rounded-sm border border-[#EED0DA] bg-white p-2">
-              <iframe
-                title="Sponsored banner advertisement"
-                srcDoc={BANNER_IFRAME_SRCDOC}
-                width={160}
-                height={300}
-                loading="lazy"
-                sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox"
-                referrerPolicy="no-referrer"
-                className="block border-0"
-              />
-            </div>
+            <SponsoredBannerFrame title="Sponsored banner advertisement — Footer" />
           </div>
         </div>
       </div>

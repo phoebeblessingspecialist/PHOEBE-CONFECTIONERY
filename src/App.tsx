@@ -10,7 +10,7 @@ import { Header } from './components/Header';
 import { Hero } from './components/Hero';
 import { MenuSection } from './components/MenuSection';
 import { SelectionDrawer } from './components/SelectionDrawer';
-import { SponsoredSection } from './components/SponsoredSection';
+import { SponsoredBannerStrip, SponsoredSection } from './components/SponsoredSection';
 import { WeddingCakesSection } from './components/WeddingCakesSection';
 import { MENU_ITEMS, type MenuItem } from './data/catalog';
 
@@ -104,6 +104,11 @@ export default function App() {
       <main>
         <Hero onBookTasting={scrollToInquiry} />
         <WeddingCakesSection onRequestDesign={handleRequestDesign} />
+        <SponsoredBannerStrip
+          placementLabel="Between Wedding Cakes and Menu"
+          linkLabel="Explore Sponsored Partner"
+          background="blush"
+        />
         <MenuSection
           cart={cart}
           totalItems={totalItems}
@@ -111,6 +116,11 @@ export default function App() {
           onAdd={handleAdd}
           onDecrement={handleDecrement}
           onOpenDrawer={() => setDrawerOpen(true)}
+        />
+        <SponsoredBannerStrip
+          placementLabel="Between Menu and Studio Craft"
+          linkLabel="View Featured Partner"
+          background="white"
         />
         <CraftAndInquirySection
           prefillNotes={prefillNotes}
