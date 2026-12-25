@@ -94,7 +94,7 @@ export function CraftAndInquirySection({
       <div className="mx-auto max-w-[1240px] px-5 sm:px-8">
         <div className="grid items-stretch gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <div className="aspect-[4/3] h-full w-full overflow-hidden rounded-sm bg-[#F4F1EC] lg:aspect-auto">
+            <div className="aspect-[4/3] h-full w-full overflow-hidden rounded-sm bg-[#FCEBF0] lg:aspect-auto">
               <ResilientImage
                 src={STUDIO_CRAFT_IMAGE}
                 alt="Pastry chef smoothing ivory Swiss meringue buttercream on a tiered wedding cake with a steel palette knife in sunlit studio"
@@ -105,35 +105,35 @@ export function CraftAndInquirySection({
           </div>
 
           <div className="flex flex-col justify-center lg:col-span-7">
-            <p className="mb-2 text-xs font-medium tracking-[0.14em] text-[#9C7C52] uppercase">
+            <p className="mb-2 text-xs font-medium tracking-[0.14em] text-[#B83B6A] uppercase">
               Our Craft &amp; Process
             </p>
-            <h2 className="text-balance font-serif text-[clamp(2rem,3.4vw,2.75rem)] leading-[1.12] font-medium text-[#1F1B18]">
+            <h2 className="text-balance font-serif text-[clamp(2rem,3.4vw,2.75rem)] leading-[1.12] font-medium text-[#2C1620]">
               Baked in small batches, balanced in sweetness.
             </h2>
-            <p className="mt-4 max-w-[58ch] text-[15px] leading-[1.7] text-[#5D554E]">
+            <p className="mt-4 max-w-[58ch] text-[15px] leading-[1.7] text-[#6B4A57]">
               Every tier is built from scratch using European cultured butter, pasture-raised eggs, whole vanilla beans, and bright seasonal fruit preserves—creating cakes that photograph serenely and slice cleanly for every guest.
             </p>
 
-            <div className="mt-10 grid gap-8 border-t border-[#E6E1D9] pt-8 sm:grid-cols-3">
+            <div className="mt-10 grid gap-8 border-t border-[#EED0DA] pt-8 sm:grid-cols-3">
               {PROCESS_STEPS.map((step) => (
                 <div key={step.number}>
-                  <span className="font-serif text-2xl font-medium text-[#9C7C52] tabular-nums">
+                  <span className="font-serif text-2xl font-medium text-[#B83B6A] tabular-nums">
                     {step.number}
                   </span>
-                  <h3 className="mt-2 font-serif text-xl font-medium text-[#1F1B18]">
+                  <h3 className="mt-2 font-serif text-xl font-medium text-[#2C1620]">
                     {step.title}
                   </h3>
-                  <p className="mt-2 text-sm leading-[1.6] text-[#5D554E]">{step.description}</p>
+                  <p className="mt-2 text-sm leading-[1.6] text-[#6B4A57]">{step.description}</p>
                 </div>
               ))}
             </div>
 
-            <blockquote className="mt-10 border-t border-[#E6E1D9] pt-8">
-              <p className="font-serif text-xl italic leading-relaxed text-[#1F1B18] sm:text-[22px]">
+            <blockquote className="mt-10 border-t border-[#EED0DA] pt-8">
+              <p className="font-serif text-xl italic leading-relaxed text-[#2C1620] sm:text-[22px]">
                 “Our four-tier elderflower and lemon cake was the quiet centerpiece of the whole evening. Not a single slice remained on the dessert table.”
               </p>
-              <footer className="mt-3 text-xs text-[#786F67]">
+              <footer className="mt-3 text-xs text-[#876371]">
                 Hannah &amp; David Okafor · Autumn Garden Reception, 120 guests
               </footer>
             </blockquote>
@@ -142,70 +142,70 @@ export function CraftAndInquirySection({
 
         <div
           id="contact"
-          className="mt-20 grid gap-10 rounded-sm border border-[#E6E1D9] bg-[#FBFBF9] p-7 sm:p-10 lg:grid-cols-12 lg:p-12"
+          className="mt-20 grid gap-10 rounded-sm border border-[#EED0DA] bg-[#FFF7F9] p-7 sm:p-10 lg:grid-cols-12 lg:p-12"
         >
           <div className="lg:col-span-5">
-            <p className="mb-2 text-xs font-medium tracking-[0.14em] text-[#9C7C52] uppercase">
+            <p className="mb-2 text-xs font-medium tracking-[0.14em] text-[#B83B6A] uppercase">
               Consultations &amp; Inquiries
             </p>
-            <h2 className="text-balance font-serif text-3xl leading-tight font-medium text-[#1F1B18] sm:text-[38px]">
+            <h2 className="text-balance font-serif text-3xl leading-tight font-medium text-[#2C1620] sm:text-[38px]">
               Book a Tasting or Request a Date
             </h2>
-            <p className="mt-4 text-[15px] leading-[1.68] text-[#5D554E]">
+            <p className="mt-4 text-[15px] leading-[1.68] text-[#6B4A57]">
               Share your wedding date, guest estimate, or patisserie menu request. We accept a limited number of custom wedding commissions each month to give every celebration focused studio time.
             </p>
 
-            <div className="mt-8 space-y-3 border-t border-[#E6E1D9] pt-6 text-sm text-[#5D554E]">
+            <div className="mt-8 space-y-3 border-t border-[#EED0DA] pt-6 text-sm text-[#6B4A57]">
               <div>
-                <p className="text-xs font-medium text-[#786F67]">Direct Email</p>
+                <p className="text-xs font-medium text-[#876371]">Direct Email</p>
                 <a
                   href="mailto:phoebeblessingconsultant@gmail.com"
-                  className="text-[#1F1B18] underline decoration-[#E6E1D9] underline-offset-4 transition-colors hover:text-[#5E2332]"
+                  className="text-[#2C1620] underline decoration-[#EED0DA] underline-offset-4 transition-colors hover:text-[#C23B6B]"
                 >
                   phoebeblessingconsultant@gmail.com
                 </a>
               </div>
               <div>
-                <p className="text-xs font-medium text-[#786F67]">Studio Hours</p>
-                <p className="text-[#1F1B18]">Wednesday – Saturday, 9:00 am – 5:30 pm</p>
+                <p className="text-xs font-medium text-[#876371]">Studio Hours</p>
+                <p className="text-[#2C1620]">Wednesday – Saturday, 9:00 am – 5:30 pm</p>
               </div>
               <div>
-                <p className="text-xs font-medium text-[#786F67]">Tasting Reservations</p>
-                <p className="text-[#1F1B18]">Pickup &amp; courier dispatch every Friday</p>
+                <p className="text-xs font-medium text-[#876371]">Tasting Reservations</p>
+                <p className="text-[#2C1620]">Pickup &amp; courier dispatch every Friday</p>
               </div>
             </div>
           </div>
 
           <div className="lg:col-span-7">
             {submittedRecord ? (
-              <div className="flex h-full flex-col justify-center rounded-sm border border-[#E6E1D9] bg-white p-7 sm:p-9">
-                <div className="flex items-center gap-2.5 text-[#5E2332]">
+              <div className="flex h-full flex-col justify-center rounded-sm border border-[#EED0DA] bg-white p-7 sm:p-9">
+                <div className="flex items-center gap-2.5 text-[#C23B6B]">
                   <CheckCircle2 className="h-5 w-5 shrink-0" aria-hidden="true" />
                   <p className="text-xs font-medium tracking-[0.1em] uppercase">
                     Inquiry Received · {submittedRecord.id}
                   </p>
                 </div>
-                <h3 className="mt-3 font-serif text-3xl font-medium text-[#1F1B18]">
+                <h3 className="mt-3 font-serif text-3xl font-medium text-[#2C1620]">
                   Thank you, {submittedRecord.name}.
                 </h3>
-                <p className="mt-2 text-sm leading-[1.65] text-[#5D554E]">
-                  Your request for <span className="font-medium text-[#1F1B18]">{submittedRecord.inquiryType}</span> has been recorded. Phoebe Confectionery will reply to{' '}
-                  <span className="font-medium text-[#1F1B18]">{submittedRecord.email}</span> with tasting availability and design next steps.
+                <p className="mt-2 text-sm leading-[1.65] text-[#6B4A57]">
+                  Your request for <span className="font-medium text-[#2C1620]">{submittedRecord.inquiryType}</span> has been recorded. Phoebe Confectionery will reply to{' '}
+                  <span className="font-medium text-[#2C1620]">{submittedRecord.email}</span> with tasting availability and design next steps.
                 </p>
 
-                <dl className="mt-6 grid gap-4 border-t border-[#E6E1D9] pt-5 text-sm sm:grid-cols-2">
+                <dl className="mt-6 grid gap-4 border-t border-[#EED0DA] pt-5 text-sm sm:grid-cols-2">
                   <div>
-                    <dt className="text-xs text-[#786F67]">Preferred Date</dt>
-                    <dd className="mt-0.5 text-[#1F1B18] tabular-nums">{submittedRecord.eventDate}</dd>
+                    <dt className="text-xs text-[#876371]">Preferred Date</dt>
+                    <dd className="mt-0.5 text-[#2C1620] tabular-nums">{submittedRecord.eventDate}</dd>
                   </div>
                   <div>
-                    <dt className="text-xs text-[#786F67]">Estimated Guests</dt>
-                    <dd className="mt-0.5 text-[#1F1B18] tabular-nums">{submittedRecord.guestCount}</dd>
+                    <dt className="text-xs text-[#876371]">Estimated Guests</dt>
+                    <dd className="mt-0.5 text-[#2C1620] tabular-nums">{submittedRecord.guestCount}</dd>
                   </div>
                   {submittedRecord.notes && (
                     <div className="sm:col-span-2">
-                      <dt className="text-xs text-[#786F67]">Design &amp; Flavor Notes</dt>
-                      <dd className="mt-0.5 text-[#1F1B18]">{submittedRecord.notes}</dd>
+                      <dt className="text-xs text-[#876371]">Design &amp; Flavor Notes</dt>
+                      <dd className="mt-0.5 text-[#2C1620]">{submittedRecord.notes}</dd>
                     </div>
                   )}
                 </dl>
@@ -214,7 +214,7 @@ export function CraftAndInquirySection({
                   <button
                     type="button"
                     onClick={() => setSubmittedRecord(null)}
-                    className="inline-flex min-h-[42px] items-center justify-center rounded-sm border border-[#E6E1D9] px-5 py-2 text-sm font-medium text-[#1F1B18] transition-colors hover:border-[#1F1B18]"
+                    className="inline-flex min-h-[42px] items-center justify-center rounded-sm border border-[#EED0DA] px-5 py-2 text-sm font-medium text-[#2C1620] transition-colors hover:border-[#2C1620]"
                   >
                     Submit Another Inquiry
                   </button>
@@ -224,10 +224,10 @@ export function CraftAndInquirySection({
               <form
                 onSubmit={handleSubmit}
                 noValidate
-                className="grid gap-5 rounded-sm border border-[#E6E1D9] bg-white p-6 sm:grid-cols-2 sm:p-8"
+                className="grid gap-5 rounded-sm border border-[#EED0DA] bg-white p-6 sm:grid-cols-2 sm:p-8"
               >
                 <div>
-                  <label htmlFor="inquiry-name" className="mb-1.5 block text-xs font-medium text-[#1F1B18]">
+                  <label htmlFor="inquiry-name" className="mb-1.5 block text-xs font-medium text-[#2C1620]">
                     Full Name
                   </label>
                   <input
@@ -237,12 +237,12 @@ export function CraftAndInquirySection({
                     value={name}
                     onChange={(event) => setName(event.target.value)}
                     placeholder="Claire Bennett"
-                    className="min-h-[44px] w-full rounded-sm border border-[#E6E1D9] bg-[#FBFBF9] px-3.5 py-2 text-sm text-[#1F1B18] placeholder:text-[#786F67]/70"
+                    className="min-h-[44px] w-full rounded-sm border border-[#EED0DA] bg-[#FFF7F9] px-3.5 py-2 text-sm text-[#2C1620] placeholder:text-[#876371]/70"
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="inquiry-email" className="mb-1.5 block text-xs font-medium text-[#1F1B18]">
+                  <label htmlFor="inquiry-email" className="mb-1.5 block text-xs font-medium text-[#2C1620]">
                     Email Address
                   </label>
                   <input
@@ -252,19 +252,19 @@ export function CraftAndInquirySection({
                     value={email}
                     onChange={(event) => setEmail(event.target.value)}
                     placeholder="claire@example.com"
-                    className="min-h-[44px] w-full rounded-sm border border-[#E6E1D9] bg-[#FBFBF9] px-3.5 py-2 text-sm text-[#1F1B18] placeholder:text-[#786F67]/70"
+                    className="min-h-[44px] w-full rounded-sm border border-[#EED0DA] bg-[#FFF7F9] px-3.5 py-2 text-sm text-[#2C1620] placeholder:text-[#876371]/70"
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="inquiry-type" className="mb-1.5 block text-xs font-medium text-[#1F1B18]">
+                  <label htmlFor="inquiry-type" className="mb-1.5 block text-xs font-medium text-[#2C1620]">
                     Inquiry Type
                   </label>
                   <select
                     id="inquiry-type"
                     value={inquiryType}
                     onChange={(event) => setInquiryType(event.target.value)}
-                    className="min-h-[44px] w-full rounded-sm border border-[#E6E1D9] bg-[#FBFBF9] px-3.5 py-2 text-sm text-[#1F1B18]"
+                    className="min-h-[44px] w-full rounded-sm border border-[#EED0DA] bg-[#FFF7F9] px-3.5 py-2 text-sm text-[#2C1620]"
                   >
                     <option>Custom Wedding Cake</option>
                     <option>Bridal Tasting Box</option>
@@ -275,7 +275,7 @@ export function CraftAndInquirySection({
 
                 <div className="grid grid-cols-2 gap-4">
                   <div>
-                    <label htmlFor="inquiry-date" className="mb-1.5 block text-xs font-medium text-[#1F1B18]">
+                    <label htmlFor="inquiry-date" className="mb-1.5 block text-xs font-medium text-[#2C1620]">
                       Event Date
                     </label>
                     <input
@@ -283,11 +283,11 @@ export function CraftAndInquirySection({
                       type="date"
                       value={eventDate}
                       onChange={(event) => setEventDate(event.target.value)}
-                      className="min-h-[44px] w-full rounded-sm border border-[#E6E1D9] bg-[#FBFBF9] px-3 py-2 text-sm text-[#1F1B18] tabular-nums"
+                      className="min-h-[44px] w-full rounded-sm border border-[#EED0DA] bg-[#FFF7F9] px-3 py-2 text-sm text-[#2C1620] tabular-nums"
                     />
                   </div>
                   <div>
-                    <label htmlFor="inquiry-guests" className="mb-1.5 block text-xs font-medium text-[#1F1B18]">
+                    <label htmlFor="inquiry-guests" className="mb-1.5 block text-xs font-medium text-[#2C1620]">
                       Guest Count
                     </label>
                     <input
@@ -298,13 +298,13 @@ export function CraftAndInquirySection({
                       placeholder="85"
                       value={guestCount}
                       onChange={(event) => setGuestCount(event.target.value)}
-                      className="min-h-[44px] w-full rounded-sm border border-[#E6E1D9] bg-[#FBFBF9] px-3 py-2 text-sm text-[#1F1B18] tabular-nums placeholder:text-[#786F67]/70"
+                      className="min-h-[44px] w-full rounded-sm border border-[#EED0DA] bg-[#FFF7F9] px-3 py-2 text-sm text-[#2C1620] tabular-nums placeholder:text-[#876371]/70"
                     />
                   </div>
                 </div>
 
                 <div className="sm:col-span-2">
-                  <label htmlFor="inquiry-notes" className="mb-1.5 block text-xs font-medium text-[#1F1B18]">
+                  <label htmlFor="inquiry-notes" className="mb-1.5 block text-xs font-medium text-[#2C1620]">
                     Design Inspiration, Venue &amp; Flavor Notes
                   </label>
                   <textarea
@@ -313,23 +313,23 @@ export function CraftAndInquirySection({
                     value={notes}
                     onChange={(event) => setNotes(event.target.value)}
                     placeholder="Share your venue setting, preferred tier styles, floral tones, or dietary requests..."
-                    className="w-full rounded-sm border border-[#E6E1D9] bg-[#FBFBF9] px-3.5 py-2.5 text-sm leading-relaxed text-[#1F1B18] placeholder:text-[#786F67]/70"
+                    className="w-full rounded-sm border border-[#EED0DA] bg-[#FFF7F9] px-3.5 py-2.5 text-sm leading-relaxed text-[#2C1620] placeholder:text-[#876371]/70"
                   />
                 </div>
 
                 {error && (
-                  <p role="alert" className="text-xs font-medium text-[#5E2332] sm:col-span-2">
+                  <p role="alert" className="text-xs font-medium text-[#C23B6B] sm:col-span-2">
                     {error}
                   </p>
                 )}
 
                 <div className="flex flex-wrap items-center justify-between gap-4 sm:col-span-2">
-                  <p className="text-xs text-[#786F67]">
+                  <p className="text-xs text-[#876371]">
                     Inquiries receive a tailored reply within two studio days.
                   </p>
                   <button
                     type="submit"
-                    className="inline-flex min-h-[44px] items-center justify-center rounded-sm bg-[#5E2332] px-7 py-2.5 text-sm font-medium text-white whitespace-nowrap shrink-0 transition-colors hover:bg-[#491A26]"
+                    className="inline-flex min-h-[44px] items-center justify-center rounded-sm bg-[#C23B6B] px-7 py-2.5 text-sm font-medium text-white whitespace-nowrap shrink-0 transition-colors hover:bg-[#A32D58]"
                   >
                     Send Inquiry
                   </button>

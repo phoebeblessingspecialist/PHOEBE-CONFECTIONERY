@@ -4,16 +4,16 @@
   --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 
-  --color-canvas: #fbfbf9;
+  --color-canvas: #FFF7F9;
   --color-surface: #ffffff;
-  --color-surface-muted: #f4f1ec;
-  --color-line: #e6e1d9;
-  --color-ink: #1f1b18;
-  --color-ink-muted: #5d554e;
-  --color-ink-subtle: #786f67;
-  --color-plum: #5e2332;
-  --color-plum-hover: #491a26;
-  --color-champagne: #9c7c52;
+  --color-surface-muted: #FCEBF0;
+  --color-line: #EED0DA;
+  --color-ink: #2C1620;
+  --color-ink-muted: #6B4A57;
+  --color-ink-subtle: #876371;
+  --color-plum: #C23B6B;
+  --color-plum-hover: #A32D58;
+  --color-champagne: #B83B6A;
 }
 
 @layer base {

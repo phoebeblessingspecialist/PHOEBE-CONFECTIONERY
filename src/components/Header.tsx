@@ -16,11 +16,11 @@ export function Header({ onBookTasting }: HeaderProps) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-[#E6E1D9] bg-[#FBFBF9]/95 backdrop-blur-sm">
+    <header className="sticky top-0 z-40 border-b border-[#EED0DA] bg-[#FFF7F9]/95 backdrop-blur-sm">
       <div className="mx-auto flex h-16 max-w-[1240px] items-center justify-between gap-8 px-5 sm:px-8 lg:h-[72px]">
         <a
           href="#top"
-          className="font-serif text-xl font-medium tracking-[0.06em] text-[#1F1B18] whitespace-nowrap shrink-0 transition-opacity hover:opacity-80 sm:text-[22px]"
+          className="font-serif text-xl font-medium tracking-[0.06em] text-[#2C1620] whitespace-nowrap shrink-0 transition-opacity hover:opacity-80 sm:text-[22px]"
         >
           PHOEBE CONFECTIONERY
         </a>
@@ -33,7 +33,7 @@ export function Header({ onBookTasting }: HeaderProps) {
             <a
               key={link.href}
               href={link.href}
-              className="text-sm font-medium text-[#5D554E] whitespace-nowrap shrink-0 transition-colors hover:text-[#1F1B18] hover:underline hover:underline-offset-4 hover:decoration-[#5E2332]/50"
+              className="text-sm font-medium text-[#6B4A57] whitespace-nowrap shrink-0 transition-colors hover:text-[#2C1620] hover:underline hover:underline-offset-4 hover:decoration-[#C23B6B]/50"
             >
               {link.label}
             </a>
@@ -44,7 +44,7 @@ export function Header({ onBookTasting }: HeaderProps) {
           <button
             type="button"
             onClick={onBookTasting}
-            className="hidden rounded-sm bg-[#5E2332] px-5 py-2.5 text-sm font-medium text-white whitespace-nowrap shrink-0 transition-colors duration-150 hover:bg-[#491A26] md:inline-flex"
+            className="hidden rounded-sm bg-[#C23B6B] px-5 py-2.5 text-sm font-medium text-white whitespace-nowrap shrink-0 transition-colors duration-150 hover:bg-[#A32D58] md:inline-flex"
           >
             Book Tasting
           </button>
@@ -54,7 +54,7 @@ export function Header({ onBookTasting }: HeaderProps) {
             aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
             aria-expanded={mobileMenuOpen}
             onClick={() => setMobileMenuOpen((open) => !open)}
-            className="inline-flex h-11 w-11 items-center justify-center rounded-sm border border-[#E6E1D9] text-[#1F1B18] transition-colors hover:bg-[#F4F1EC] md:hidden"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-sm border border-[#EED0DA] text-[#2C1620] transition-colors hover:bg-[#FCEBF0] md:hidden"
           >
             {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
@@ -62,14 +62,14 @@ export function Header({ onBookTasting }: HeaderProps) {
       </div>
 
       {mobileMenuOpen && (
-        <div className="border-t border-[#E6E1D9] bg-[#FBFBF9] px-5 py-5 md:hidden">
+        <div className="border-t border-[#EED0DA] bg-[#FFF7F9] px-5 py-5 md:hidden">
           <nav aria-label="Mobile navigation" className="flex flex-col gap-1">
             {NAV_LINKS.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className="flex min-h-[44px] items-center border-b border-[#E6E1D9]/60 text-base font-medium text-[#1F1B18] transition-colors hover:text-[#5E2332]"
+                className="flex min-h-[44px] items-center border-b border-[#EED0DA]/60 text-base font-medium text-[#2C1620] transition-colors hover:text-[#C23B6B]"
               >
                 {link.label}
               </a>
@@ -80,7 +80,7 @@ export function Header({ onBookTasting }: HeaderProps) {
                 setMobileMenuOpen(false);
                 onBookTasting();
               }}
-              className="mt-4 inline-flex min-h-[44px] w-full items-center justify-center rounded-sm bg-[#5E2332] px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#491A26]"
+              className="mt-4 inline-flex min-h-[44px] w-full items-center justify-center rounded-sm bg-[#C23B6B] px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#A32D58]"
             >
               Book Tasting
             </button>

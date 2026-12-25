@@ -97,7 +97,7 @@ export default function App() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#FBFBF9] text-[#1F1B18]">
+    <div className="min-h-screen bg-[#FFF7F9] text-[#2C1620]">
       <Header onBookTasting={scrollToInquiry} />
 
       <main>
