@@ -1,0 +1,6 @@
+{
+  "name": "PHOEBE CONFECTIONERY",
+  "description": "Custom wedding cakes and artisanal patisserie menu by Phoebe Confectionery. Developed by Phoebe Blessing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
